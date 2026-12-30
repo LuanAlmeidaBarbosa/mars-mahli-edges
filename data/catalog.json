@@ -1,0 +1,32 @@
+[
+  {
+    "id": "PIA20171",
+    "sol": 1184,
+    "field_mm": [
+      36,
+      27
+    ],
+    "scene": "High Dune surface",
+    "source": "https://science.nasa.gov/resource/surface-close-up-of-a-martian-sand-dune/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/downloadable_items/3/8/38970_mars-rover-curiosity-surface-close-up-martian-sand-dune-pia20171.jpg",
+    "rover": "Curiosity",
+    "camera": "MAHLI",
+    "credit": "NASA/JPL-Caltech/MSSS",
+    "sha256": "54a9aab330393de643a4c96c1ed8b59937b8229fe1846f5470dbf5c91adac2d7"
+  },
+  {
+    "id": "PIA20170",
+    "sol": 1182,
+    "field_mm": [
+      33,
+      25
+    ],
+    "scene": "Wheel-disturbed sand, focus merge",
+    "source": "https://science.nasa.gov/resource/martian-sand-disturbed-by-rover-wheel/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/downloadable_items/3/8/38969_mars-curiosity-rover-martian-sand-disturbed-wheel-pia20170.jpg",
+    "rover": "Curiosity",
+    "camera": "MAHLI",
+    "credit": "NASA/JPL-Caltech/MSSS",
+    "sha256": "50dea06487c8aace90a29fd404059df8fdce17e6c36098fed0ff4a25109bff5b"
+  }
+]
